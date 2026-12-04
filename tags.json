@@ -93,7 +93,8 @@
     "Cocoa Cocoa",
     "Same Old Smile",
     "YUMMY",
-    "JAVA TEA – OLD vs NEW"
+    "JAVA TEA – OLD vs NEW",
+    "Two Sides of Me"
   ],
   "Y2K": [
     "COME MY WAY",
@@ -188,7 +189,8 @@
     "POP! POP! CHAMPAGNE!",
     "White Keys, Black Feelings — 白い旋律、黒い感情",
     "IVORY RUSH",
-    "PLAY IT WILD"
+    "PLAY IT WILD",
+    "Two Sides of Me"
   ],
   "K-POP": [
     "Beer Fever 2",
@@ -308,7 +310,8 @@
     "午前零時の余白 — After Midnight",
     "Midnight After Hours",
     "Cocoa Cocoa",
-    "JAVA TEA – OLD vs NEW"
+    "JAVA TEA – OLD vs NEW",
+    "Two Sides of Me"
   ],
   "conga": [
     "Butterfly Effect",
@@ -348,5 +351,8 @@
   ],
   "soul": [
     "Midnight After Hours"
+  ],
+  "piano riff": [
+    "Two Sides of Me"
   ]
 }

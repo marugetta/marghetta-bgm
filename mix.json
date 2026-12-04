@@ -1231,6 +1231,22 @@
   },
   "silence": 255.83
  },
+ "Two Sides of Me": {
+  "beat": 0.46233,
+  "start": 0.0,
+  "end": 190.16,
+  "silence": 193.13,
+  "duration": 194.6,
+  "key": "4A",
+  "in": {
+   "beat": 0.46246,
+   "downbeat": 1.158
+  },
+  "out": {
+   "beat": 0.46225,
+   "downbeat": 146.306
+  }
+ },
  "Wa Ensemble!!": {
   "beat": 0.44941,
   "start": 1.0,
