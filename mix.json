@@ -591,6 +591,22 @@
   },
   "silence": 222.44
  },
+ "Marugetta in the Sunshine （リミックス）": {
+  "beat": 0.45422,
+  "start": 0.13,
+  "end": 236.02,
+  "silence": 236.4,
+  "duration": 236.4,
+  "key": "11A",
+  "in": {
+   "beat": 0.45223,
+   "downbeat": 0.815
+  },
+  "out": {
+   "beat": 0.45395,
+   "downbeat": 192.625
+  }
+ },
  "Midnight After Hours": {
   "beat": 0.46206,
   "start": 0.08,
