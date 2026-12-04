@@ -1343,6 +1343,22 @@
    "downbeat": 277.336
   }
  },
+ "YUKI - Kiss me Kiss me - Treblo": {
+  "beat": 0.44269,
+  "start": 0.08,
+  "end": 231.54,
+  "silence": 232.34,
+  "duration": 233.08,
+  "key": "5B",
+  "in": {
+   "beat": 0.44411,
+   "downbeat": 0.945
+  },
+  "out": {
+   "beat": 0.44498,
+   "downbeat": 187.137
+  }
+ },
  "YUMMY": {
   "beat": 0.4473,
   "start": 0.08,
