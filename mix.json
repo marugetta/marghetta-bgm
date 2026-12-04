@@ -351,6 +351,22 @@
    "downbeat": 284.624
   }
  },
+ "IGNITE THE NIGHT": {
+  "beat": 0.43883,
+  "start": 0.0,
+  "end": 297.16,
+  "silence": 298.0,
+  "duration": 299.52,
+  "key": "6A",
+  "in": {
+   "beat": 0.43948,
+   "downbeat": 1.322
+  },
+  "out": {
+   "beat": 0.43827,
+   "downbeat": 253.639
+  }
+ },
  "IVORY RUSH": {
   "beat": 0.46149,
   "start": 0.62,
