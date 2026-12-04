@@ -383,6 +383,22 @@
   },
   "silence": 233.16
  },
+ "JAVA TEA – OLD vs NEW": {
+  "beat": 0.45119,
+  "start": 0.33,
+  "end": 285.92,
+  "silence": 286.81,
+  "duration": 287.24,
+  "key": "5A",
+  "in": {
+   "beat": 0.45355,
+   "downbeat": 1.422
+  },
+  "out": {
+   "beat": 0.44885,
+   "downbeat": 242.114
+  }
+ },
  "Ka･Gu・Ya ~ Marugetta Wagakki House ~": {
   "beat": 0.44107,
   "start": 1.28,
