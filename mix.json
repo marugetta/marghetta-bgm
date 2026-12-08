@@ -1519,6 +1519,22 @@
   },
   "silence": 271.8
  },
+ "バレンタインの共犯者 ～My Sweetest Crime～ - Violin & Piano Extended Mix": {
+  "beat": 0.4437,
+  "start": 0.1,
+  "end": 310.35,
+  "silence": 311.34,
+  "duration": 313.56,
+  "key": "5A",
+  "in": {
+   "beat": 0.4454,
+   "downbeat": 1.681
+  },
+  "out": {
+   "beat": 0.4456,
+   "downbeat": 265.697
+  }
+ },
  "マルゲッタのハロウィン": {
   "beat": 0.45211,
   "start": 0.1,
