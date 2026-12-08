@@ -239,6 +239,22 @@
   },
   "silence": 276.87
  },
+ "FIND MY SKY": {
+  "beat": 0.44752,
+  "start": 0.12,
+  "end": 291.5,
+  "silence": 292.8,
+  "duration": 292.8,
+  "key": "12B",
+  "in": {
+   "beat": 0.44809,
+   "downbeat": 1.843
+  },
+  "out": {
+   "beat": 0.4491,
+   "downbeat": 247.667
+  }
+ },
  "Flip-flip": {
   "beat": 0.45111,
   "start": 0.41,

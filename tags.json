@@ -101,7 +101,8 @@
     "SAX RIOT – Marugetta",
     "YUKI - Kiss me Kiss me - Treblo",
     "IGNITE THE NIGHT",
-    "好きじゃないなら、優しくしないで。 ～DON'T BE SO SWEET～"
+    "好きじゃないなら、優しくしないで。 ～DON'T BE SO SWEET～",
+    "FIND MY SKY"
   ],
   "Y2K": [
     "COME MY WAY",
@@ -262,7 +263,8 @@
     "I'm NOT OKAY!",
     "Same Old Smile",
     "きらきら恋",
-    "君が降りる駅"
+    "君が降りる駅",
+    "FIND MY SKY"
   ],
   "orchestra": [
     "Contraste",
@@ -379,5 +381,8 @@
   ],
   "YUKI": [
     "YUKI - Kiss me Kiss me - Treblo"
+  ],
+  "techno": [
+    "FIND MY SKY"
   ]
 }
