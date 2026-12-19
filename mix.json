@@ -255,6 +255,22 @@
    "downbeat": 247.667
   }
  },
+ "Feel the Rhythm - DJ Extended Mix": {
+  "beat": 0.43796,
+  "start": 0.39,
+  "end": 341.75,
+  "silence": 342.04,
+  "duration": 342.32,
+  "key": "1A",
+  "in": {
+   "beat": 0.43794,
+   "downbeat": 0.473
+  },
+  "out": {
+   "beat": 0.43676,
+   "downbeat": 298.145
+  }
+ },
  "Flip-flip": {
   "beat": 0.45111,
   "start": 0.41,

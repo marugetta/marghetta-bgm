@@ -108,7 +108,8 @@
     "Stay in the Afterglow",
     "SAME AS ME - Girl Group Mix",
     "UNSENT LOVE　～送信できない想い～",
-    "Pa Pa Pa  ~ Feel the Heat ~"
+    "Pa Pa Pa  ~ Feel the Heat ~",
+    "Feel the Rhythm - DJ Extended Mix"
   ],
   "Y2K": [
     "COME MY WAY",
@@ -215,7 +216,8 @@
     "Two Sides of Me",
     "SAX RIOT – Marugetta",
     "IGNITE THE NIGHT",
-    "Pa Pa Pa  ~ Feel the Heat ~"
+    "Pa Pa Pa  ~ Feel the Heat ~",
+    "Feel the Rhythm - DJ Extended Mix"
   ],
   "K-POP": [
     "Beer Fever 2",
@@ -357,7 +359,8 @@
     "YUMMY",
     "IGNITE THE NIGHT",
     "SUMMER ECHOES （リミックス）",
-    "Pa Pa Pa  ~ Feel the Heat ~"
+    "Pa Pa Pa  ~ Feel the Heat ~",
+    "Feel the Rhythm - DJ Extended Mix"
   ],
   "rap": [
     "Glitter POP",
@@ -409,5 +412,11 @@
   ],
   "Latin": [
     "SUMMER ECHOES （リミックス）"
+  ],
+  "african": [
+    "Feel the Rhythm - DJ Extended Mix"
+  ],
+  "tribal": [
+    "Feel the Rhythm - DJ Extended Mix"
   ]
 }
