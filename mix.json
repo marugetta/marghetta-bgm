@@ -831,6 +831,22 @@
   },
   "silence": 207.12
  },
+ "Pa Pa Pa  ~ Feel the Heat ~": {
+  "beat": 0.43853,
+  "start": 0.35,
+  "end": 264.6,
+  "silence": 266.3,
+  "duration": 266.8,
+  "key": "5A",
+  "in": {
+   "beat": 0.43571,
+   "downbeat": 1.341
+  },
+  "out": {
+   "beat": 0.43679,
+   "downbeat": 219.848
+  }
+ },
  "Pa-Pi-Pu Summer Lights": {
   "beat": 0.4503,
   "start": 0.0,
