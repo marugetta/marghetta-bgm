@@ -1359,6 +1359,22 @@
    "downbeat": 146.306
   }
  },
+ "UNSENT LOVE　～送信できない想い～": {
+  "beat": 0.44886,
+  "start": 0.24,
+  "end": 311.18,
+  "silence": 311.32,
+  "duration": 311.48,
+  "key": "4A",
+  "in": {
+   "beat": 0.45114,
+   "downbeat": 0.79
+  },
+  "out": {
+   "beat": 0.449,
+   "downbeat": 267.612
+  }
+ },
  "Wa Ensemble!!": {
   "beat": 0.44941,
   "start": 1.0,
