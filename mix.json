@@ -1135,6 +1135,22 @@
   },
   "silence": 307.47
  },
+ "Stay in the Afterglow": {
+  "beat": 0.43932,
+  "start": 0.08,
+  "end": 265.72,
+  "silence": 265.76,
+  "duration": 265.76,
+  "key": "6A",
+  "in": {
+   "beat": 0.44156,
+   "downbeat": 1.842
+  },
+  "out": {
+   "beat": 0.44047,
+   "downbeat": 222.293
+  }
+ },
  "String of Violin": {
   "beat": 0.45238,
   "start": 1.23,
