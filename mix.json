@@ -943,6 +943,22 @@
   },
   "silence": 274.63
  },
+ "SAME AS ME - Girl Group Mix": {
+  "beat": 0.45304,
+  "start": 0.09,
+  "end": 310.62,
+  "silence": 311.36,
+  "duration": 312.4,
+  "key": "4B",
+  "in": {
+   "beat": 0.4515,
+   "downbeat": 0.208
+  },
+  "out": {
+   "beat": 0.45256,
+   "downbeat": 267.103
+  }
+ },
  "SAX ARENA": {
   "beat": 0.43985,
   "start": 0.56,
