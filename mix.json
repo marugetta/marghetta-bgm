@@ -991,6 +991,22 @@
   },
   "silence": 286.24
  },
+ "SUMMER ECHOES （リミックス）": {
+  "beat": 0.45462,
+  "start": 0.21,
+  "end": 168.95,
+  "silence": 169.32,
+  "duration": 169.32,
+  "key": "6B",
+  "in": {
+   "beat": 0.45566,
+   "downbeat": 1.853
+  },
+  "out": {
+   "beat": 0.4532,
+   "downbeat": 124.272
+  }
+ },
  "SWING TONIGHT": {
   "beat": 0.46064,
   "start": 0.56,

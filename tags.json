@@ -103,7 +103,8 @@
     "IGNITE THE NIGHT",
     "好きじゃないなら、優しくしないで。 ～DON'T BE SO SWEET～",
     "FIND MY SKY",
-    "バレンタインの共犯者 ～My Sweetest Crime～ - Violin & Piano Extended Mix"
+    "バレンタインの共犯者 ～My Sweetest Crime～ - Violin & Piano Extended Mix",
+    "SUMMER ECHOES （リミックス）"
   ],
   "Y2K": [
     "COME MY WAY",
@@ -343,7 +344,8 @@
     "Butterfly Effect",
     "Marugetta",
     "YUMMY",
-    "IGNITE THE NIGHT"
+    "IGNITE THE NIGHT",
+    "SUMMER ECHOES （リミックス）"
   ],
   "rap": [
     "Glitter POP",
@@ -391,5 +393,8 @@
   ],
   "バレンタイン": [
     "バレンタインの共犯者 ～My Sweetest Crime～ - Violin & Piano Extended Mix"
+  ],
+  "Latin": [
+    "SUMMER ECHOES （リミックス）"
   ]
 }
